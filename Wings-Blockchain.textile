@@ -1,7 +1,7 @@
 Welcome to Wings Blockchain
 ### 温格区块链资源库
 
-📚  "经典书籍":(https://github.com/davidmen123/eBooks/find/main)
+📚  "经典书籍":https://github.com/davidmen123/eBooks/find/main
 
 🔗  "交易所链接":https://github.com/davidmen123/tools/issues/3
 
