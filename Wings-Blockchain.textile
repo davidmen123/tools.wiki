@@ -11,5 +11,7 @@ Welcome to Wings Blockchain
 
 📖  "数据查询工具":https://github.com/davidmen123/tools/issues/6#issue-1062224547
 
+🎮  "链游常用工具":https://github.com/davidmen123/tools/issues/7#issue-1062244179
+
 
 
