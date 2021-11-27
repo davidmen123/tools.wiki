@@ -15,5 +15,7 @@ Welcome to Wings Blockchain
 
 📮  "部分大V推特":https://github.com/davidmen123/tools/issues/8#issue-1064943141
 
+🐳  "鲸鱼持仓地址":https://docs.google.com/spreadsheets/d/1X7aKw7XEGoGw5AX1WnX6Rs-T8BXMDg7LvC5zSHR5Wn4/htmlview
+
 
 
