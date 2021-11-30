@@ -1,6 +1,8 @@
 Welcome to Wings Blockchain
 * 温格区块链资源库
 
+鲸鱼持仓链接要在vpn环境下才能打开
+
 📚  "经典书籍":https://github.com/davidmen123/eBooks/find/main
 
 🔗  "交易所链接":https://github.com/davidmen123/tools/issues/3
@@ -16,6 +18,8 @@ Welcome to Wings Blockchain
 📮  "部分大V推特":https://github.com/davidmen123/tools/issues/8#issue-1064943141
 
 🐳  "鲸鱼持仓地址":https://docs.google.com/spreadsheets/d/1X7aKw7XEGoGw5AX1WnX6Rs-T8BXMDg7LvC5zSHR5Wn4/htmlview
+
+🏠  "联系我":https://github.com/davidmen123/tools/issues/9#issue-1067476177
 
 
 
