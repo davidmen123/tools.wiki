@@ -1,7 +1,9 @@
 Welcome to Wings Blockchain
 * 温格区块链资源库
 
-鲸鱼持仓链接要在vpn环境下才能打开
+鲸鱼持仓链接要在vpn环境下才能打开，“工具合集”是所有工具都在其中，下方的是做了一些简单的分类
+
+🧰  "工具合集":https://github.com/davidmen123/tools/issues/1#issue-941654770
 
 📚  "经典书籍":https://github.com/davidmen123/eBooks/find/main
 
