@@ -19,6 +19,8 @@ Welcome to Wings Blockchain
 
 🐳  "鲸鱼持仓地址":https://docs.google.com/spreadsheets/d/1X7aKw7XEGoGw5AX1WnX6Rs-T8BXMDg7LvC5zSHR5Wn4/htmlview
 
+🔧  "海外社交工具":https://github.com/davidmen123/tools/issues/10#issue-1067482570
+
 🏠  "联系我":https://github.com/davidmen123/tools/issues/9#issue-1067476177
 
 
