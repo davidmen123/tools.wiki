@@ -21,6 +21,8 @@ Welcome to Wings Blockchain
 
 🔧  "海外社交工具":https://github.com/davidmen123/tools/issues/10#issue-1067482570
 
+⌚️  "BTC估值与逃顶模型":https://github.com/davidmen123/tools/issues/11#issue-1067485693
+
 🏠  "联系我":https://github.com/davidmen123/tools/issues/9#issue-1067476177
 
 
