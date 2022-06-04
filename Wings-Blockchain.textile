@@ -28,7 +28,7 @@ Welcome to Wings Blockchain
 
 ⌚️  "BTC估值与逃顶模型":https://github.com/davidmen123/tools/issues/11#issue-1067485693
 
-💳  "机构和项目融资查询":https://github.com/davidmen123/tools/issues/13#issue-1072833706
+💳  "项目融资解锁查询":https://github.com/davidmen123/tools/issues/13#issue-1072833706
 
 🏠  "联系我":https://github.com/davidmen123/tools/issues/9#issue-1067476177
 
