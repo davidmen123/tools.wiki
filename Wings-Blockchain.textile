@@ -30,5 +30,6 @@ Welcome to Wings Blockchain
 
 🏠  "联系我":https://github.com/davidmen123/tools/issues/9#issue-1067476177
 
-鲸鱼持仓链接要在vpn环境下才能打开，“工具合集”是所有工具都在其中，整理者推特twitter：@mindwingsD ｜公众号：温格区块链
+鲸鱼持仓链接要在vpn环境下才能打开，“工具合集”是所有工具都在其中。
+整理者推特Twitter：@mindwingsD ｜公众号：温格区块链
 
