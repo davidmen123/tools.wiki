@@ -28,9 +28,9 @@ Welcome to Wings‘ Web3 Institute
 
 💳  "项目融资解锁查询":https://github.com/davidmen123/tools/issues/13#issue-1072833706
 
-🏠  "联系我":https://github.com/davidmen123/tools/issues/9#issue-1067476177
+💰  "仓位配置PPT":https://github.com/davidmen123/tools/blob/b1628934c5c53938bfe5e311dfc970910e7cfaac/2023-2025%E7%AD%96%E7%95%A5%E9%85%8D%E7%BD%AE.pdf
 
-💰  "公开课仓位配置"
+🏠  "联系我":https://github.com/davidmen123/tools/issues/9#issue-1067476177
 
 鲸鱼持仓链接要在vpn环境下才能打开，“工具合集”是所有工具都在其中。
 整理者推特Twitter：@mindwingsD ｜公众号：温格区块链
